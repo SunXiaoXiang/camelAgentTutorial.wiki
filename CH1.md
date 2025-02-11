@@ -214,7 +214,7 @@ response = agent.step(user_msg)
 print(response.msgs[0].content)
 ```
 
-![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/3.png)
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/2.png)
 
 ## 1.3 Hello CAMEL！
 ### 1.3.1 尝试RolePlaying
@@ -375,6 +375,7 @@ response = agent.step("你好，请介绍下你自己！")
 print(agent.system_message)
 print(response.msgs[0].content)
 ```
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/3.png)
 
 output_language，类似于 prompt 约束 response 的语言种类，注意的是，他只在 init 才能被设置，之后更改并不起作用。
 ## 1.4 作业
