@@ -321,6 +321,62 @@ if __name__ == "__main__":
 ![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/4.png)
 
 ### 1.3.2 尝试其他模型的不同输出语言
+
+```python
+from colorama import Fore
+
+from camel.configs import ZhipuAIConfig
+from camel.societies import RolePlaying
+from camel.utils import print_text_animated
+from camel.models import ModelFactory
+from camel.types import ModelPlatformType,ModelType
+from camel.agents import ChatAgent
+from dotenv import load_dotenv
+
+import os
+load_dotenv()
+api_key = os.getenv('QWEN_API_KEY')
+
+model = ModelFactory.create(
+	model_platform=ModelPlatformType.OPENAI_COMPATIBLE_MODEL,
+	model_type="Qwen/Qwen2.5-72B-Instruct",
+	url='https://api-inference.modelscope.cn/v1/',
+	api_key=api_key
+)
+
+agent = ChatAgent(
+	system_message="你是一个好奇的智能体，正在探索宇宙的奥秘。",
+	model=model,
+	output_language='中文'
+)
+response = agent.step("你好，请介绍下你自己！")
+print(agent.system_message)
+print(response.msgs[0].content)
+
+agent = ChatAgent(
+	system_message="你是一个好奇的智能体，正在探索宇宙的奥秘。",
+	model=model,
+	output_language='English'
+)
+
+#agent.output_language = 'English'
+response = agent.step("你好，请介绍下你自己！")
+print(agent.system_message)
+print(response.msgs[0].content)
+
+agent = ChatAgent(
+	system_message="你是一个好奇的智能体，正在探索宇宙的奥秘。",
+	model=model,
+	output_language='JP-jp'
+)
+
+#agent.output_language = 'JP-jp'
+response = agent.step("你好，请介绍下你自己！")
+print(agent.system_message)
+print(response.msgs[0].content)
+```
+
+output_language，类似于 prompt 约束 response 的语言种类，注意的是，他只在 init 才能被设置，之后更改并不起作用。
 ## 1.4 作业
 ### 1.4.1 基础作业
 
