@@ -164,7 +164,7 @@ response = agent.step(user_msg)
 print(response.msgs[0].content)
 ```
 这两个例子执行的结果是：
-![[Pasted image 20250211111049.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/1.png)
 
 发现有一行 WARNING - Invalid or missing `max_tokens` in `model_config_dict`. Defaulting to 999_999_999 tokens.
 检查 API Doc https://docs.camel-ai.org/camel.models.html#camel.models.ModelFactory
@@ -214,7 +214,7 @@ response = agent.step(user_msg)
 print(response.msgs[0].content)
 ```
 
-![[Pasted image 20250211111449.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/3.png)
 
 ## 1.3 Hello CAMEL！
 ### 1.3.1 尝试RolePlaying
@@ -318,7 +318,7 @@ if __name__ == "__main__":
 	main()
 ```
 
-![[Pasted image 20250211205212.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/4.png)
 
 ### 1.3.2 尝试其他模型的不同输出语言
 ## 1.4 作业
@@ -430,7 +430,7 @@ if __name__ == "__main__":
 ```
 
 输出的内容和我设想的差不多，他不止会写代码，还是你的生活百事通
-![[Pasted image 20250211232042.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch1/5.png)
 
 
 一点思考，曾经想通过 uv 做虚拟环境，发现 pip install 时报错，而 conda 执行并不会报错。
