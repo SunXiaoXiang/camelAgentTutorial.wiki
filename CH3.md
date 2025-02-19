@@ -427,7 +427,7 @@ print(user_response)
 print(assistant_response)
 ```
 
-![[Pasted image 20250219222249.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/01.png)
 
 3. 和你的 AI-Scoiety 一起解决任务
 
@@ -564,7 +564,7 @@ run(society)
 ```
 
 执行过程
-![[Pasted image 20250219233321.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/02.png)
 
 
 进阶学习
@@ -661,7 +661,7 @@ run(society)
 
 输入数字可以选择你想要让AI_Assistant去执行的选项，如果你选择第四个选项，则将由你亲自指导AI_Assistant，该AI-Society会要求你输入内容来指导AI_Assistant：
 
-![[Pasted image 20250219233806.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/03.png)
 
 但是如果，将"human"以外的参数赋值给_`critic_role_name`_，则将创建一个 CriticAgent，自动与其交互。
 
@@ -757,7 +757,7 @@ def run(society, round_limit: int=10):
 run(society)
 ```
 
-![[Pasted image 20250220004947.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/04.png)
 
 # 3.3. 创建你的Workforce
 
@@ -917,9 +917,10 @@ task = workforce.process_task(task)
 print(task.result)
 ```
 
-![[Pasted image 20250220010221.png]]
 
-![[Pasted image 20250220010546.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/05.png)
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/06.png)
 
 
 ## 3.2.2 利用workforce组建hackathon评审团
@@ -1408,7 +1409,7 @@ task = workforce.process_task(task)
 print(task.result)
 ```
 
-![[Pasted image 20250220011220.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/07.png)
 
 ## 3.4.2  用 workforce 实现自己的智能体（小说家）
 
@@ -1525,5 +1526,4 @@ task = Task(
 task = workforce.process_task(task)
 print(task.result)
 ```
-
-![[Pasted image 20250220012205.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch3/08.png)
