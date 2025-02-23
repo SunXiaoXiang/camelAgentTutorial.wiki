@@ -67,7 +67,7 @@ print(f"Raw Bytes: {file_obj.raw_bytes}")
 
 当pdf 有多页的时候，可以遍历列表 file_obj.docs，file_obj.docs是一个列表，包含了 PDF 文件的所有页面，每个页面是一个字典，包含页面的内容和其他信息，例如：file_obj.docs[0] 是第一页，file_obj.docs[1] 是第二页。len(file_obj.docs) 可以返回 pdf 的总页数。
 
-![[Pasted image 20250222014018.png]]
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/01.png)
 
 ### 4.1.2.3 Unstructured IO 模块
 
@@ -86,8 +86,8 @@ example_url = ("https://hub.baai.ac.cn/view/41733")
 elements = uio.parse_file_or_url(example_url)
 print(("\n\n".join([str(el) for el in elements])))
 ```
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/02.png)
 
-![[Pasted image 20250222014708.png]]
  也可以用print(("\n".join([str(el) for el in elements])))，这样文字之间不会有空行。
 
 **利用** **`clean_text_data`** **进行多文本数据清洗**
@@ -106,7 +106,8 @@ cleaned_text = uio.clean_text_data(text=example_dirty_text,
                                    clean_options=options)
 print(cleaned_text)
 ```
-![[Pasted image 20250222015839.png]]
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/03.png)
 
 **目前支持的清理操作**:
 
@@ -886,7 +887,8 @@ embeddings = sentence_encoder.embed_list(["Hello, world!", "Another example"])
 print(embeddings)
 ```
 
-![[Pasted image 20250223215646.png]]
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/04.png)
 
 4. VisionLanguageEmbedding
     
@@ -912,7 +914,8 @@ embeddings = vlm_embedding.embed_list(test_images)
 print(embeddings)
 ```
 
-![[Pasted image 20250223222411.png]]
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/05.png)
 
 ## 4.1.4 Storages
 
@@ -1221,7 +1224,8 @@ print(retrieved_info)
 ```
 
 **输出示例**：
-![[Pasted image 20250223231800.png]]
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/06.png)
 
 
 
@@ -1478,7 +1482,8 @@ print(results)
 [{'similarity score': '0.8193796123510835', 'content path': 'local_data/camel_paper.pdf', 'metadata': {'filetype': 'application/pdf', 'languages': ['eng'], 'page_number': 1}, 'extra_info': {}, 'text': '3 2 0 2\n\nv o N 2\n\n] I\n\nA . s c [\n\n2 v 0 6 7 7 1 . 3 0 3 2 : v i X r a\n\nCAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society https://www.camel-ai.org\n\nGuohao Li∗ Hasan Abed Al Kader Hammoud*\n\nHani Itani*\n\nDmitrii Khizbullin\n\nBernard Ghanem\n\nKing Abdullah University of Science and Technology (KAUST)\n\nAbstract'}]
 ```
 
-![[Pasted image 20250223233442.png]]
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/07.png)
 
 
 返回的字典包括：
@@ -1647,7 +1652,8 @@ print(single_agent("如果我对贡献CAMEL项目感兴趣，我应该怎么做�
 print(single_agent("什么是RolePlaying?"))
 ```
 
-![[Pasted image 20250223234559.png]]
+
+![](https://github.com/SunXiaoXiang/camelAgentTutorial/blob/main/imgs/ch4/08.png)
 
 
 ## 4.4.2 Rewriting
